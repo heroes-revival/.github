@@ -16,6 +16,7 @@ already have a copy of the game play it again, without the original servers.
 ## The game is not included
 
 Nothing here contains the game or its files, and we cannot say where to get them. Each player supplies their own copy.
+[Why, and what could change](https://github.com/heroes-revival/heroes-revival-patcher/blob/main/docs/get-the-game-files.md).
 
 ## Finished, not maintained
 
