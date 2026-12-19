@@ -11,7 +11,7 @@ already have a copy of the game play it again, without the original servers.
 | [heroes-revival-patcher](https://github.com/heroes-revival/heroes-revival-patcher) | **Start here.** Turns your copy of the game into an app that works again, without a computer or internet | Players |
 | [heroes-revival-server](https://github.com/heroes-revival/heroes-revival-server) | Plays the part of the old servers. Run it on a computer to change settings or use the trainer | Curious players, developers |
 | [heroes-revival-app64](https://github.com/heroes-revival/heroes-revival-app64) | Lets the 32-bit game run on 64-bit phones. Already inside the patcher | Developers |
-| [dh-preservation-notes](https://github.com/heroes-revival/dh-preservation-notes) | How the original game and its servers worked | Researchers, developers |
+| [Documentation index](https://github.com/heroes-revival/heroes-revival-server/blob/main/docs/README.md) | How the game, its server and their requests work | Curious players, developers |
 
 ## The game is not included
 
